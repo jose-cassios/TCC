@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+projeto/dados/
+projeto/maestro-v3.0.0/
+projeto/resultados/
+Referencias/
+RSL/
+Documento de Consulta.pdf
+overleaf.txt
