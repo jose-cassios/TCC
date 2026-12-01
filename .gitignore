@@ -1,10 +1,21 @@
 .venv/
+venv/
+.python-version
 __pycache__/
+*.py[cod]
 .ipynb_checkpoints/
-projeto/dados/
-projeto/maestro-v3.0.0/
-projeto/resultados/
+
+
+/projeto/dados/
+/projeto/maestro-v3.0.0/
+/projeto/resultados/
+*.part
+
+.DS_Store
+Thumbs.db
+
 Referencias/
 RSL/
 Documento de Consulta.pdf
 overleaf.txt
+notas.docx
